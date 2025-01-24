@@ -64,5 +64,6 @@ For production deployment or hosting on a Tomcat web server, refer to the detail
 
 - **Deployment Guide**: How to build and deploy the application in a production environment.  
 - **Feature Documentation**: A detailed guide to the key features of eCRNow-UI.  
-- **Troubleshooting & FAQ**: Solutions to common setup and runtime issues.  
+- **Troubleshooting & FAQ**: Solutions to common setup and runtime issues.
+- **Migration Plan**: Step-by-step instructions for migrating to newer versions or transitioning the application to a different environment.  
 
