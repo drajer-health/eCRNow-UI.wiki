@@ -55,11 +55,6 @@ Update the following key in the `.env` file to point to your eCRNow backend serv
 REACT_APP_ECR_BASE_URL=<backend_service_base_url>
 ```
 
-### Additional Configurations
-
-For production deployment or hosting on a Tomcat web server, refer to the detailed instructions in the file: **`Steps to Run eCRNow-UI.docx`**.
-
-
 ## Placeholders for Upcoming Pages
 
 - **Deployment Guide**: How to build and deploy the application in a production environment.  
